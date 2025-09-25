@@ -1,0 +1,2 @@
+# ohos_swig_example
+使用swig生成大量的中间代码以及native侧和Arkts侧完美的多线程调用、HarmonyOS/HarmonyNext，基于node-addon-api8.5版
