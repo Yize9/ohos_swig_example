@@ -1,0 +1,14 @@
+#-enable-property-obfuscation
+#-enable-string-property-obfuscation
+
+#-keep-dts ./src/main/cpp/types/foxit_rdk.d.ts
+
+#-keep-global-name
+#PDFViewCtrl
+#PDFViewCtrlModel
+#FoxitRDK
+
+#-keep-comments
+#PDFViewCtrl
+#PDFViewCtrlModel
+#FoxitRDK

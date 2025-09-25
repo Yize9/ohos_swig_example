@@ -1,0 +1,18 @@
+{
+  "module": {
+    "name": "library",
+    "type": "shared",
+    "deviceTypes": [
+      "default",
+      "tablet",
+      "2in1"
+    ],
+    "deliveryWithInstall": true,
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET",
+        "reason": "$string:page_show",
+      },
+    ]
+  }
+}
